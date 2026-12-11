@@ -49,7 +49,13 @@ for marker, replacement in replacements:
 body = re.sub(r'<!--.*?-->', '', body, flags=re.S)
 rendered = markdown.markdown(body, extensions=['tables', 'fenced_code', 'attr_list'])
 parts = re.split(r'(?=<h2>)', rendered)
-hero = '<header class="hero">' + parts[0] + '</header>'
+header_copy = parts[0]
+notice = re.search(r'<blockquote>\s*(.*?)\s*</blockquote>', header_copy, flags=re.S)
+assert notice, 'Research update must appear after the header links and before the main text.'
+notice_body = re.sub(r'<p><strong>(.*?)</strong></p>', r'<h2 id="research-update-title">\1</h2>', notice.group(1), count=1)
+header_copy = header_copy[:notice.start()] + header_copy[notice.end():]
+hero = '<header class="hero">' + header_copy + '</header>'
+hero += '<aside class="research-update" aria-labelledby="research-update-title">' + notice_body + '</aside>'
 ids = ['idea', 'information', 'compatibility', 'reasoning', 'outlook', 'citation']
 assert len(parts) - 1 == len(ids)
 sections = []

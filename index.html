@@ -20,8 +20,11 @@
 <main id="main"><header class="hero"><h1>Thinking is Talking</h1>
 <h3>Looped Transformers Natively Support Latent Communication</h3>
 <p><strong>Jiaheng Chen</strong> · Harbin Institute of Technology, Shenzhen</p>
-<p><a href="https://arxiv.org/pdf/2612.16395">Paper</a> · <a href="https://arxiv.org/abs/2612.16395">arXiv</a> · <a href="https://github.com/11isnotavailable/Thinking-is-Talking">Code</a> · <a href="#citation">BibTeX</a></p>
-</header><section id="idea" class="content-section"><h2>What if the interface for thinking were already an interface for communication?</h2>
+<p><a href="https://arxiv.org/pdf/2612.16395">Paper</a> · <a href="https://arxiv.org/abs/2612.16395">arXiv</a> · <a href="https://github.com/11isnotavailable/Thinking-is-Talking">Code</a> · <a href="mailto:jiac41752@gmail.com">Contact</a> · <a href="#citation">BibTeX</a></p>
+
+</header><aside class="research-update" aria-labelledby="research-update-title"><h2 id="research-update-title">Research Update — December 2026</h2>
+<p>Larger-scale experiments are underway. A revised manuscript and the corresponding code will be released soon.</p>
+<p>We welcome research discussions and potential collaborations.</p></aside><section id="idea" class="content-section"><h2>What if the interface for thinking were already an interface for communication?</h2>
 <p>Language models compute in continuous latent spaces, yet typically communicate through discrete text. Latent communication bypasses this conversion, but how can one model interpret another model's internal states?</p>
 <p><strong>We find that suitable looped Transformers already possess a native communication interface.</strong> In a directly recurrent architecture, the output of a computational module becomes its input in the next iteration. If a module can process its own output, another instance of the same module should be able to process it as well.</p>
 <p>Two independently running instances with identical frozen weights can exchange internal states directly, without additional training, representation alignment, or text generation for the message itself.</p>

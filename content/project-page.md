@@ -4,7 +4,13 @@
 
 **Jiaheng Chen** · Harbin Institute of Technology, Shenzhen
 
-[Paper](https://arxiv.org/pdf/2612.16395) · [arXiv](https://arxiv.org/abs/2612.16395) · [Code](https://github.com/11isnotavailable/Thinking-is-Talking) · [BibTeX](#citation)
+[Paper](https://arxiv.org/pdf/2612.16395) · [arXiv](https://arxiv.org/abs/2612.16395) · [Code](https://github.com/11isnotavailable/Thinking-is-Talking) · [Contact](mailto:jiac41752@gmail.com) · [BibTeX](#citation)
+
+> **Research Update — December 2026**
+>
+> Larger-scale experiments are underway. A revised manuscript and the corresponding code will be released soon.
+>
+> We welcome research discussions and potential collaborations.
 
 ## What if the interface for thinking were already an interface for communication?
 
