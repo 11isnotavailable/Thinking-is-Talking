@@ -1,0 +1,64 @@
+[
+  {
+    "asset": "figure-01-native",
+    "source": "Paper PDF, page 3",
+    "source_sha256": "dd689147fc14d439440cba90a1c99abaf4877f431d452704c3de14291e68f172",
+    "crop": [
+      108,
+      66,
+      489,
+      226
+    ]
+  },
+  {
+    "asset": "figure-02-interfaces",
+    "source": "Paper PDF, page 4",
+    "source_sha256": "dd689147fc14d439440cba90a1c99abaf4877f431d452704c3de14291e68f172",
+    "crop": [
+      116,
+      69,
+      479,
+      218
+    ]
+  },
+  {
+    "asset": "figure-03-transfer",
+    "source": "figures/controlled_transfer.pdf",
+    "source_sha256": "3029748961cb327ebc839a72d431388252d905e386525b183b21fac27978b0d1"
+  },
+  {
+    "asset": "figure-04-depth",
+    "source": "figures/depth_robustness.pdf",
+    "source_sha256": "0c3fa75983394c540af03ad017743f0d6d8caf45ba4534b9a498982641ca633b"
+  },
+  {
+    "asset": "figure-05-compatibility",
+    "source": "figures/layer_compatibility_v2/layer_compatibility_accuracy.pdf",
+    "source_sha256": "f95d7446fd35f11f2b888b5403cee71b22c93b2e6ed506562ea769ad53023a8a"
+  },
+  {
+    "asset": "figure-06-extension",
+    "source": "figures/depth_extension.pdf",
+    "source_sha256": "b224ca3cf932f36ebba5b4ab5131fc88a1a34edf62a75e749bb92f44df221f55"
+  },
+  {
+    "asset": "figure-07-architectures",
+    "source": "figures/architecture_communication.pdf",
+    "source_sha256": "e80a254f18ce437c3e751e3c13f77bd4720f72df712d554ea1d7e658728ff46b"
+  },
+  {
+    "asset": "figure-08-efficiency",
+    "source": "figures/reasoning_pareto_wide.pdf",
+    "source_sha256": "60ca0d40994d2c597fd0443d7800bb56ec0e82f8a09fc9a6315e983e90c2edc3"
+  },
+  {
+    "asset": "figure-10-gain",
+    "source": "figures/layer_compatibility_v2/layer_compatibility_gain.pdf",
+    "source_sha256": "f1984d5f487a4fbf11d4951e84302036da69a8508fa749f69a9245f56bd0b5b3"
+  },
+  {
+    "asset": "figure-11-recovery",
+    "source": "figures/layer_compatibility_v2/layer_compatibility_recovery.pdf",
+    "source_sha256": "9e1c454fd4c27dc16dd9f5102f6ee6acf7cf319d0db9900fb9485ff79a12e121"
+  }
+]
